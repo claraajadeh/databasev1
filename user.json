@@ -1,0 +1,17 @@
+[
+  {
+    "nama": "Budi Santoso",
+    "password": "guru123",
+    "role": "guru"
+  },
+  {
+    "nama": "Siti Rahayu",
+    "password": "murid456",
+    "role": "murid"
+  },
+  {
+    "nama": "Ahmad Fauzi",
+    "password": "siswa789",
+    "role": "murid"
+  }
+]
